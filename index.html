@@ -8,12 +8,26 @@
 <link rel="stylesheet" href="style.css">
 <link rel="icon" type="image/svg+xml" href="assets/signature-mark.svg">
 <script defer src="script.js"></script>
+<style>
+/* Professional credentials */
+.certifications{padding-top:0}
+.certification-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.certification-card{display:flex;flex-direction:column;min-width:0;padding:25px 23px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,var(--soft),var(--white) 72%)}
+.certification-card .job-date{margin:0 0 12px;padding:0}
+.certification-card h3{font-size:20px;letter-spacing:-.45px;line-height:1.35;margin:0 0 9px}
+.certification-issuer{font-size:15px;color:var(--muted);margin:0 0 22px}
+.certification-id{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:13px;margin:auto 0 0;overflow-wrap:anywhere}
+.certification-id strong{color:var(--ink);font-weight:600}
+@media(min-width:781px) and (max-width:1020px){.header-contact{display:none}.header nav{gap:16px}}
+@media(max-width:900px){.certification-grid{gap:12px}.certification-card{padding:20px 16px}}
+@media(max-width:680px){.certification-grid{grid-template-columns:1fr}.certification-card{padding:20px}.certification-issuer{margin-bottom:16px}}
+</style>
 </head>
 <body>
 <header class="header">
  <div class="nav-wrap">
  <a class="brand signature-brand" href="#home" aria-label="Gabe Ramirez — home"><img src="assets/signature.svg" alt="Gabe Ramirez" width="358" height="100"></a>
- <nav id="navigation" aria-label="Main navigation"><a href="#clients">Clients</a><a href="#specialties">Specialties</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+ <nav id="navigation" aria-label="Main navigation"><a href="#clients">Clients</a><a href="#specialties">Specialties</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
  <a href="mailto:jesusramirez0196@outlook.com" class="header-contact">Let's talk</a>
  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><span></span><span></span></button>
  </div>
@@ -84,6 +98,29 @@
   <article><div class="job-date">Previous experience</div><div><h3>Escrow Specialist</h3><p class="company">Action Property Management, via Gordian Staffing <span>· Irvine, California</span></p><p>Escrow requests, settlement statements, fund allocations, and coordination with buyers, sellers and lenders using CondoCerts and CINC.</p></div></article>
  </div>
  <div class="tools-row"><h3>Tools I work with</h3><div class="tag-row"><span>AppFolio</span><span>CINC</span><span>Rent Manager</span><span>Google Workspace</span><span>Microsoft 365</span><span>RingCentral</span><span>Slack</span><span>DocuSign</span><span>PandaDoc</span><span>Claude</span><span>ChatGPT</span><span>n8n</span></div></div>
+</section>
+<section class="section container certifications" id="certifications" aria-labelledby="certifications-title">
+ <div class="section-heading"><h2 id="certifications-title">Certifications<span class="accent">.</span></h2></div>
+ <div class="certification-grid">
+  <article class="certification-card">
+   <p class="job-date"><time datetime="2024-11">November 2024</time></p>
+   <h3>The Basics of Fair Housing Certification Course</h3>
+   <p class="certification-issuer">The Fair Housing Institute, Inc.</p>
+   <p class="certification-id">Credential ID: <strong>0214029485</strong></p>
+  </article>
+  <article class="certification-card">
+   <p class="job-date"><time datetime="2023-07">July 2023</time></p>
+   <h3>Community Association Manager</h3>
+   <p class="certification-issuer">Institute of Real Estate Management (IREM®)</p>
+   <p class="certification-id">Credential ID: <strong>WHQJCWTFRJ</strong></p>
+  </article>
+  <article class="certification-card">
+   <p class="job-date"><time datetime="2021-10">October 2021</time></p>
+   <h3>EF SET</h3>
+   <p class="certification-issuer">EF Language Abroad</p>
+   <p class="certification-id">Credential ID: <strong>f8cuzk</strong></p>
+  </article>
+ </div>
 </section>
 <section class="about about-collapsible" id="about"><div class="container">
  <details class="about-disclosure" id="about-disclosure">
